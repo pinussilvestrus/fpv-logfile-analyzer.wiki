@@ -1,5 +1,5 @@
 1. [Einführung](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Einf%C3%BChrung)
 1. [Anforderungen](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Anforderungen)
 1. [genutzte Frameworks](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Frameworks)
-1. [Architektur](https://github.com/schul-cloud/pinussilvestrus/fpv-logfile-analyzer/wiki/Architektur)
-1. [Installation und Benutzung](https://github.com/schulcloud/schulcloud-server/wiki/Installation)
+1. [Architektur](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Architektur)
+1. [Installation und Benutzung](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Installation)
