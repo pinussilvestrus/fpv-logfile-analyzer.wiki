@@ -1,5 +1,3 @@
-# Abstract des Projekts
-
 Im Rahmen des Forschungsprojekts wurden folgende Zielsetzungen definiert:
 
 * Ermittlung/ Abschätzung des Ausgangszustandes (wie hoch war Energieverbrauch im Ausgangszustand in den Laboren des FB AI (oder Gesamthochschule))
