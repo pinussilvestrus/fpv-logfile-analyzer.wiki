@@ -4,4 +4,4 @@
 1. [genutzte Frameworks](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Frameworks)
 1. [Architektur](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Architektur)
 1. [Installation und Benutzung](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Installation)
-1. [Future Work](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/FutureWork)
+1. [Future Work](https://github.com/pinussilvestrus/fpv-logfile-analyzer/wiki/Future-Work)
