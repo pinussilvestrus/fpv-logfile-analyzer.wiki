@@ -1,9 +1,7 @@
 # Abstract des Projekts
-Die Verbesserung der Energieeffizienz ist ein Nachhaltigkeitsziel im Rahmen der SDG (9.4.1). Die Zielerreichung basiert sowohl auf technischen Maßnahmen als auch auf Verhaltensänderungen. Hochschulen können das Thema „Energieeffizienz“ in allen Handlungsfeldern: Lehre und Forschung, beim Betrieb der Hochschule sowie bei Transferaktivitäten (Third Mission) adressieren, wobei die einzelnen Handlungsfelder einander bedingen. 
-Am Beispiel der Steigerung des Übergangs von individuellen Arbeitsplatzrechnern zu virtuellen Maschinen wird die Methodik zur Ermittlung der Energieeffizienz erläutert sowie die Ergebnisse vorgestellt. Im Ergebnis werden Berechnungen zu erreichbaren Einsparpotentialen vorgenommen. Das gewählte Fallbeispiel aus dem Handlungsfeld „Hochschulbetrieb“ soll auch Eingang finden in Praktika bei Studierenden der Automatisierungstechnik und Informatik, beim Orientierungsstudium sowie für weitere Team- und Projektarbeiten (Handlungsfeld: Lehre). 
-Im Speziellen wird ein Vergleich zwischen Ausgangszustand (physische Arbeitsplatzrechner) und neuem Zustand (Virtualisierung des Arbeitsrechners und Übertragung der Rechenleistung in die Serverräume) angestrebt. Hierfür werden verschiedene Messungen vorgenommen und die Ergebnissein einem eigens implementierten Analysetool ausgewertet. Dieses kann als Grundlage für eine automatisierte Berechnung von Energieeinsparpotentialen, beispielsweise für den Einsatz imLehrbetrieb, dienen.
 
-# Ziele des Projekt
+Im Rahmen des Forschungsprojekts wurden folgende Zielsetzungen definiert:
+
 * Ermittlung/ Abschätzung des Ausgangszustandes (wie hoch war Energieverbrauch im Ausgangszustand in den Laboren des FB AI (oder Gesamthochschule))
 * Berechnungen der theoretischen Einsparpotentiale (untere Berücksichtigung zusätzlicher Aufwendungen im Rechenzentrum)
 * Auswertung der Aufzeichnungen des derzeitigen Verbrauch
