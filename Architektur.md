@@ -10,4 +10,4 @@ Der View wird innerhalb der Controller instanziiert. Diese finden sich im Untero
 
 ## Analyse-Skript
 
-todo: Berechnungsschema, Funktionen etc.
+Das [Analyse-Skript](https://github.com/pinussilvestrus/fpv-logfile-analyzer/blob/master/lib/index.js) wird sowohl von der Web-Anwendung (Controller), als auch vom Command Line Interface benutzt, um fhem-Logdateien einzulesen und auszuwerten. Als Ergebnis kann entweder ein fertiges Diagramm erstellt werden oder die Rohdaten in JSON-Format ausgegeben werden. Dafür bietet das Skript eine Reihe von Funktionen, die innerhalb des Quelltextes genau dokumentiert sind. 
