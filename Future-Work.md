@@ -1,1 +1,1 @@
-todo
+Dieses Projekt soll innerhalb von studentischen Projekten erweitert werden. Für mögliche Anknüpfungsprojekte steht die [Issues-Seite](https://github.com/pinussilvestrus/fpv-logfile-analyzer/issues) dieses Projekts bereit.
